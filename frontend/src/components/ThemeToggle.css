@@ -1,0 +1,14 @@
+.theme-toggle {
+  display: flex; align-items: center; gap: 8px;
+  padding: 8px 16px; border-radius: 20px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  font-size: 0.85rem; font-weight: 600;
+  cursor: pointer; transition: all 0.3s ease;
+}
+.theme-toggle:hover {
+  border-color: #f39c12;
+  color: #f39c12;
+}
+.theme-toggle svg { font-size: 0.9rem; }

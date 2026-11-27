@@ -1,0 +1,16 @@
+.venv/
+venv/
+node_modules/
+build/
+dist/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+backend/voltguard.db
+backend/temp/
+dataset/consumer_data.csv
+frontend/test_bulk.csv
+frontend/test_bulk_v2.csv
+frontend/public/test_bulk_v2.csv

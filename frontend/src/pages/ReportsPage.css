@@ -1,0 +1,337 @@
+/* Reuse PredictPage base styles */
+.app-layout,
+.sidebar,
+.sidebar-logo,
+.logo-icon,
+.logo-text,
+.sidebar-nav,
+.nav-item,
+.nav-icon,
+.sidebar-bottom,
+.user-info,
+.avatar,
+.user-name,
+.user-role,
+.logout-btn,
+.main,
+.topbar,
+.page-title,
+.page-sub,
+.badge,
+.content {
+  /* inherited from PredictPage.css via app-layout */
+}
+
+/* ── Summary Cards ── */
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.sum-card {
+  padding: 18px 20px;
+  border-radius: 14px;
+  border: 1px solid;
+  text-align: center;
+}
+.sum-card h3 {
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+.sum-card p {
+  font-size: 0.78rem;
+  margin-top: 4px;
+  opacity: 0.75;
+  text-transform: uppercase;
+}
+.sum-card.total {
+  background: linear-gradient(135deg, #0d1f3c, #0d2a4a);
+  border-color: #2471a3;
+}
+.sum-card.total h3 {
+  color: #5dade2;
+}
+.sum-card.fraud {
+  background: linear-gradient(135deg, #2a0d0d, #3a1212);
+  border-color: #922b21;
+}
+.sum-card.fraud h3 {
+  color: #f1948a;
+}
+.sum-card.legit {
+  background: linear-gradient(135deg, #0d2a0d, #0d3a1a);
+  border-color: #1e8449;
+}
+.sum-card.legit h3 {
+  color: #58d68d;
+}
+.sum-card.rate {
+  background: linear-gradient(135deg, #2a1e0d, #3a2a0d);
+  border-color: #9a7d0a;
+}
+.sum-card.rate h3 {
+  color: #f8c471;
+}
+
+/* ── Filters ── */
+.filters-bar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+.search-input {
+  flex: 1;
+  min-width: 200px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 0.88rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.search-input:focus {
+  border-color: #3498db;
+}
+.filter-select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 0.85rem;
+  outline: none;
+  cursor: pointer;
+}
+.filter-select option {
+  background: var(--bg-secondary);
+}
+.clear-btn {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #922b21;
+  background: rgba(231, 76, 60, 0.08);
+  color: #e74c3c;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.clear-btn:hover {
+  background: rgba(231, 76, 60, 0.15);
+}
+.export-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid #1e8449;
+  background: rgba(46, 204, 113, 0.08);
+  color: #2ecc71;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.export-btn:hover {
+  background: rgba(46, 204, 113, 0.15);
+}
+
+/* ── Table ── */
+.table-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+.reports-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.reports-table th {
+  padding: 12px 14px;
+  text-align: left;
+  color: #5d9cec;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid var(--border-color);
+  background: rgba(52, 152, 219, 0.05);
+  white-space: nowrap;
+}
+.reports-table th.sortable {
+  cursor: pointer;
+  user-select: none;
+}
+.reports-table th.sortable:hover {
+  color: #fff;
+}
+.sort-arrow {
+  color: #f39c12;
+}
+.reports-table td {
+  padding: 12px 14px;
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  border-bottom: 1px solid rgba(30, 58, 110, 0.5);
+  white-space: nowrap;
+}
+.reports-table tr:last-child td {
+  border-bottom: none;
+}
+.reports-table tr:hover td {
+  background: rgba(52, 152, 219, 0.04);
+}
+.row-fraud td {
+  background: rgba(231, 76, 60, 0.02);
+}
+
+.cat-tag {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+/* Prob mini bar */
+.prob-mini {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 90px;
+}
+.prob-mini-bar {
+  height: 6px;
+  border-radius: 3px;
+  flex: 1;
+  transition: width 0.3s;
+}
+
+/* Risk + Status tags */
+.risk-tag {
+  padding: 3px 10px;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.risk-high {
+  background: rgba(231, 76, 60, 0.2);
+  color: #e74c3c;
+}
+.risk-medium {
+  background: rgba(243, 156, 18, 0.2);
+  color: #f39c12;
+}
+.risk-low {
+  background: rgba(46, 204, 113, 0.2);
+  color: #2ecc71;
+}
+.status-tag {
+  padding: 3px 10px;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.st-fraud {
+  background: rgba(231, 76, 60, 0.15);
+  color: #e74c3c;
+}
+.st-legit {
+  background: rgba(46, 204, 113, 0.15);
+  color: #2ecc71;
+}
+
+.investigate-btn {
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid #2471a3;
+  background: rgba(52, 152, 219, 0.1);
+  color: #5d9cec;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.investigate-btn:hover {
+  background: rgba(52, 152, 219, 0.2);
+}
+.no-data {
+  text-align: center;
+  padding: 40px;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+/* ── Pagination ── */
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 8px;
+}
+.page-btn {
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.page-btn:hover:not(:disabled) {
+  border-color: #3498db;
+  color: #5d9cec;
+}
+.page-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.page-active {
+  background: #2471a3 !important;
+  border-color: #3498db !important;
+  color: #fff !important;
+}
+.page-info {
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  margin-left: 8px;
+}
+
+
+/* ── Light Theme Summary Card Overrides ── */
+[data-theme="light"] .sum-card.total {
+  background: rgba(52, 152, 219, 0.1);
+  border-color: #3498db;
+}
+[data-theme="light"] .sum-card.total h3 {
+  color: #2980b9;
+}
+
+[data-theme="light"] .sum-card.fraud {
+  background: rgba(231, 76, 60, 0.1);
+  border-color: #e74c3c;
+}
+[data-theme="light"] .sum-card.fraud h3 {
+  color: #c0392b;
+}
+
+[data-theme="light"] .sum-card.legit {
+  background: rgba(46, 204, 113, 0.1);
+  border-color: #2ecc71;
+}
+[data-theme="light"] .sum-card.legit h3 {
+  color: #27ae60;
+}
+
+[data-theme="light"] .sum-card.rate {
+  background: rgba(243, 156, 18, 0.1);
+  border-color: #f39c12;
+}
+[data-theme="light"] .sum-card.rate h3 {
+  color: #d35400;
+}
+
+[data-theme="light"] .sum-card p {
+  color: var(--text-secondary);
+}

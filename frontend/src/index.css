@@ -1,0 +1,41 @@
+/* ── Theme Variables ── */
+:root {
+  --bg-primary:    #060b18;
+  --bg-secondary:  #0d1b3e;
+  --bg-card:       linear-gradient(135deg, #0d1b3e, #0a1628);
+  --border-color:  #1e3a6e;
+  --text-primary:  #ffffff;
+  --text-secondary:#8892a4;
+  --text-label:    #5d9cec;
+  --sidebar-bg:    linear-gradient(180deg, #0d1b3e 0%, #060b18 100%);
+  --nav-active:    rgba(52,152,219,0.15);
+  --nav-hover:     rgba(52,152,219,0.08);
+  --input-bg:      #0d1b3e;
+  --shadow:        0 4px 24px rgba(0,0,0,0.3);
+  --transition:    all 0.3s ease;
+}
+
+[data-theme="light"] {
+  --bg-primary:    #f0f4ff;
+  --bg-secondary:  #ffffff;
+  --bg-card:       linear-gradient(135deg, #ffffff, #f8faff);
+  --border-color:  #dce6f7;
+  --text-primary:  #1a1f2e;
+  --text-secondary:#5a6a85;
+  --text-label:    #2471a3;
+  --sidebar-bg:    linear-gradient(180deg, #ffffff 0%, #f4f7fe 100%);
+  --nav-active:    rgba(52,152,219,0.2);
+  --nav-hover:     rgba(52,152,219,0.1);
+  --input-bg:      #f0f4ff;
+  --shadow:        0 4px 24px rgba(0,0,0,0.08);
+  --transition:    all 0.3s ease;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  transition: var(--transition);
+}
